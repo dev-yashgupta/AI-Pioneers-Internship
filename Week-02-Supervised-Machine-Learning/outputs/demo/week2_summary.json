@@ -1,0 +1,15 @@
+{
+  "classification": {
+    "best_by_f1": "Logistic Regression",
+    "rows": 1800,
+    "positive_rate": 0.2561111111111111,
+    "excluded_features": ["duration"]
+  },
+  "regression": {
+    "best_by_rmse": "Linear Regression",
+    "rows": 442,
+    "feature_count": 10
+  },
+  "model_families": ["Logistic Regression", "Linear Regression", "Decision Tree", "Random Forest", "K-Nearest Neighbors"],
+  "note": "Classification metrics in outputs/demo were generated from the synthetic offline fixture. Regression uses the Scikit-learn Diabetes teaching dataset."
+}
