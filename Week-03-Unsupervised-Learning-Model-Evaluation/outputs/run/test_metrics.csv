@@ -1,0 +1,3 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,roc_auc_ovr_macro,test_samples
+Logistic Regression,0.9722222222222222,0.9777777777777779,0.9666666666666667,0.9709618874773139,1.0,36
+Random Forest,1.0,1.0,1.0,1.0,1.0,36
