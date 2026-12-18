@@ -1,0 +1,72 @@
+{
+  "dataset": "scikit-learn Wine Recognition dataset",
+  "samples": 178,
+  "features": 13,
+  "classes": [
+    "class_0",
+    "class_1",
+    "class_2"
+  ],
+  "pca": {
+    "components_for_95_percent_variance": 10,
+    "explained_variance_first_two": 0.5540633835693527,
+    "explained_variance_95_total": 0.9616971684450643
+  },
+  "clustering": [
+    {
+      "model": "K-Means",
+      "silhouette": 0.2848589191898987,
+      "davies_bouldin": 1.3891879777181648,
+      "calinski_harabasz": 70.94000800315118,
+      "ari": 0.8974949815093207,
+      "nmi": 0.8758935341223069
+    },
+    {
+      "model": "Hierarchical (Ward)",
+      "silhouette": 0.2774439826952265,
+      "davies_bouldin": 1.4185919431857326,
+      "calinski_harabasz": 67.6474675044098,
+      "ari": 0.7899332213582837,
+      "nmi": 0.7864652657004837
+    }
+  ],
+  "cv_baseline": [
+    {
+      "model": "Logistic Regression",
+      "accuracy_mean": 0.9790640394,
+      "precision_macro_mean": 0.9789393939,
+      "recall_macro_mean": 0.9828282828,
+      "f1_macro_mean": 0.9796369712,
+      "roc_auc_ovr_mean": 0.9993464052
+    },
+    {
+      "model": "Random Forest",
+      "accuracy_mean": 0.9790640394,
+      "precision_macro_mean": 0.9785185185,
+      "recall_macro_mean": 0.9828282828,
+      "f1_macro_mean": 0.9789226855,
+      "roc_auc_ovr_mean": 0.9980392157
+    }
+  ],
+  "test_metrics": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.9722222222,
+      "precision_macro": 0.9777777778,
+      "recall_macro": 0.9666666667,
+      "f1_macro": 0.9709618875,
+      "roc_auc_ovr_macro": 1,
+      "test_samples": 36
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 1,
+      "precision_macro": 1,
+      "recall_macro": 1,
+      "f1_macro": 1,
+      "roc_auc_ovr_macro": 1,
+      "test_samples": 36
+    }
+  ],
+  "note": "Cluster fitting did not use class labels. ARI and NMI were calculated only as external validation."
+}
